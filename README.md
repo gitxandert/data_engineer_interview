@@ -1,4 +1,4 @@
-Terminal Familiarity Quiz
+# Terminal Familiarity Quiz
 
 1. Enter the archive/ directory.
 2. List the directory's contents.
