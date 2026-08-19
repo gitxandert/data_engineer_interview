@@ -1,0 +1,7 @@
+SURGICAL PATHOLOGY
+MRN: P1017
+Accession: SP-1017-1
+Collected: 2020-01-14
+FINAL DIAGNOSIS:
+Lung adenocarcinoma.
+Stage: II

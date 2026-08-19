@@ -1,0 +1,4 @@
+CASE SP-1011-1
+SUBJECT p1011
+Microscopic description: lesional tissue present.
+Conclusion: findings support Breast carcinoma.

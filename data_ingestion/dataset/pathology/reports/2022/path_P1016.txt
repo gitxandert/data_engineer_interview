@@ -1,0 +1,5 @@
+Path report
+ID P1016
+Colorectal adenocarcinoma
+collection date 10/07/2019
+Comment: correlate clinically.

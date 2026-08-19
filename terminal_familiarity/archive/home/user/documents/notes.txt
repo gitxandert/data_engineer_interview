@@ -1,0 +1,4 @@
+Terminal practice notes
+=======================
+Remember to check the current directory before moving files.
+

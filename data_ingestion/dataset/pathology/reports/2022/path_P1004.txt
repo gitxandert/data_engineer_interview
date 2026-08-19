@@ -1,0 +1,5 @@
+Path report
+ID P1004
+Prostate adenocarcinoma
+collection date 10/23/2021
+Comment: correlate clinically.

@@ -1,0 +1,347 @@
+# Terminal Practice Ideas
+
+Small exercises for learning file navigation, search, text processing, permissions, archives, and shell scripting.
+
+## Files and folders
+
+001. Create a directory tree with nested project folders.
+002. Inspect a directory tree with nested project folders.
+003. Search a directory tree with nested project folders.
+004. Sort a directory tree with nested project folders.
+005. Filter a directory tree with nested project folders.
+006. Rename a directory tree with nested project folders.
+007. Compare a directory tree with nested project folders.
+008. Archive a directory tree with nested project folders.
+009. Validate a directory tree with nested project folders.
+010. Summarize a directory tree with nested project folders.
+011. Create files whose names contain spaces and punctuation.
+012. Inspect files whose names contain spaces and punctuation.
+013. Search files whose names contain spaces and punctuation.
+014. Sort files whose names contain spaces and punctuation.
+015. Filter files whose names contain spaces and punctuation.
+016. Rename files whose names contain spaces and punctuation.
+017. Compare files whose names contain spaces and punctuation.
+018. Archive files whose names contain spaces and punctuation.
+019. Validate files whose names contain spaces and punctuation.
+020. Summarize files whose names contain spaces and punctuation.
+021. Create a set of empty placeholder files.
+022. Inspect a set of empty placeholder files.
+023. Search a set of empty placeholder files.
+024. Sort a set of empty placeholder files.
+025. Filter a set of empty placeholder files.
+026. Rename a set of empty placeholder files.
+027. Compare a set of empty placeholder files.
+028. Archive a set of empty placeholder files.
+029. Validate a set of empty placeholder files.
+030. Summarize a set of empty placeholder files.
+031. Create documents grouped by year and month.
+032. Inspect documents grouped by year and month.
+033. Search documents grouped by year and month.
+034. Sort documents grouped by year and month.
+035. Filter documents grouped by year and month.
+036. Rename documents grouped by year and month.
+037. Compare documents grouped by year and month.
+038. Archive documents grouped by year and month.
+039. Validate documents grouped by year and month.
+040. Summarize documents grouped by year and month.
+
+## Search and discovery
+
+041. Create notes containing repeated keywords.
+042. Inspect notes containing repeated keywords.
+043. Search notes containing repeated keywords.
+044. Sort notes containing repeated keywords.
+045. Filter notes containing repeated keywords.
+046. Rename notes containing repeated keywords.
+047. Compare notes containing repeated keywords.
+048. Archive notes containing repeated keywords.
+049. Validate notes containing repeated keywords.
+050. Summarize notes containing repeated keywords.
+051. Create logs containing warning and error levels.
+052. Inspect logs containing warning and error levels.
+053. Search logs containing warning and error levels.
+054. Sort logs containing warning and error levels.
+055. Filter logs containing warning and error levels.
+056. Rename logs containing warning and error levels.
+057. Compare logs containing warning and error levels.
+058. Archive logs containing warning and error levels.
+059. Validate logs containing warning and error levels.
+060. Summarize logs containing warning and error levels.
+061. Create source files containing TODO comments.
+062. Inspect source files containing TODO comments.
+063. Search source files containing TODO comments.
+064. Sort source files containing TODO comments.
+065. Filter source files containing TODO comments.
+066. Rename source files containing TODO comments.
+067. Compare source files containing TODO comments.
+068. Archive source files containing TODO comments.
+069. Validate source files containing TODO comments.
+070. Summarize source files containing TODO comments.
+071. Create documents modified on different dates.
+072. Inspect documents modified on different dates.
+073. Search documents modified on different dates.
+074. Sort documents modified on different dates.
+075. Filter documents modified on different dates.
+076. Rename documents modified on different dates.
+077. Compare documents modified on different dates.
+078. Archive documents modified on different dates.
+079. Validate documents modified on different dates.
+080. Summarize documents modified on different dates.
+
+## Text processing
+
+081. Create a CSV list of books and authors.
+082. Inspect a CSV list of books and authors.
+083. Search a CSV list of books and authors.
+084. Sort a CSV list of books and authors.
+085. Filter a CSV list of books and authors.
+086. Rename a CSV list of books and authors.
+087. Compare a CSV list of books and authors.
+088. Archive a CSV list of books and authors.
+089. Validate a CSV list of books and authors.
+090. Summarize a CSV list of books and authors.
+091. Create a TSV table of names and scores.
+092. Inspect a TSV table of names and scores.
+093. Search a TSV table of names and scores.
+094. Sort a TSV table of names and scores.
+095. Filter a TSV table of names and scores.
+096. Rename a TSV table of names and scores.
+097. Compare a TSV table of names and scores.
+098. Archive a TSV table of names and scores.
+099. Validate a TSV table of names and scores.
+100. Summarize a TSV table of names and scores.
+101. Create a log with timestamps and status codes.
+102. Inspect a log with timestamps and status codes.
+103. Search a log with timestamps and status codes.
+104. Sort a log with timestamps and status codes.
+105. Filter a log with timestamps and status codes.
+106. Rename a log with timestamps and status codes.
+107. Compare a log with timestamps and status codes.
+108. Archive a log with timestamps and status codes.
+109. Validate a log with timestamps and status codes.
+110. Summarize a log with timestamps and status codes.
+111. Create a word list containing duplicates.
+112. Inspect a word list containing duplicates.
+113. Search a word list containing duplicates.
+114. Sort a word list containing duplicates.
+115. Filter a word list containing duplicates.
+116. Rename a word list containing duplicates.
+117. Compare a word list containing duplicates.
+118. Archive a word list containing duplicates.
+119. Validate a word list containing duplicates.
+120. Summarize a word list containing duplicates.
+
+## Permissions and links
+
+121. Create scripts with different execute permissions.
+122. Inspect scripts with different execute permissions.
+123. Search scripts with different execute permissions.
+124. Sort scripts with different execute permissions.
+125. Filter scripts with different execute permissions.
+126. Rename scripts with different execute permissions.
+127. Compare scripts with different execute permissions.
+128. Archive scripts with different execute permissions.
+129. Validate scripts with different execute permissions.
+130. Summarize scripts with different execute permissions.
+131. Create files with read-only permissions.
+132. Inspect files with read-only permissions.
+133. Search files with read-only permissions.
+134. Sort files with read-only permissions.
+135. Filter files with read-only permissions.
+136. Rename files with read-only permissions.
+137. Compare files with read-only permissions.
+138. Archive files with read-only permissions.
+139. Validate files with read-only permissions.
+140. Summarize files with read-only permissions.
+141. Create symbolic links pointing into an archive.
+142. Inspect symbolic links pointing into an archive.
+143. Search symbolic links pointing into an archive.
+144. Sort symbolic links pointing into an archive.
+145. Filter symbolic links pointing into an archive.
+146. Rename symbolic links pointing into an archive.
+147. Compare symbolic links pointing into an archive.
+148. Archive symbolic links pointing into an archive.
+149. Validate symbolic links pointing into an archive.
+150. Summarize symbolic links pointing into an archive.
+151. Create hard links sharing one underlying file.
+152. Inspect hard links sharing one underlying file.
+153. Search hard links sharing one underlying file.
+154. Sort hard links sharing one underlying file.
+155. Filter hard links sharing one underlying file.
+156. Rename hard links sharing one underlying file.
+157. Compare hard links sharing one underlying file.
+158. Archive hard links sharing one underlying file.
+159. Validate hard links sharing one underlying file.
+160. Summarize hard links sharing one underlying file.
+
+## Archives and compression
+
+161. Create a tar archive containing project notes.
+162. Inspect a tar archive containing project notes.
+163. Search a tar archive containing project notes.
+164. Sort a tar archive containing project notes.
+165. Filter a tar archive containing project notes.
+166. Rename a tar archive containing project notes.
+167. Compare a tar archive containing project notes.
+168. Archive a tar archive containing project notes.
+169. Validate a tar archive containing project notes.
+170. Summarize a tar archive containing project notes.
+171. Create a gzip-compressed application log.
+172. Inspect a gzip-compressed application log.
+173. Search a gzip-compressed application log.
+174. Sort a gzip-compressed application log.
+175. Filter a gzip-compressed application log.
+176. Rename a gzip-compressed application log.
+177. Compare a gzip-compressed application log.
+178. Archive a gzip-compressed application log.
+179. Validate a gzip-compressed application log.
+180. Summarize a gzip-compressed application log.
+181. Create a zip bundle of sample documents.
+182. Inspect a zip bundle of sample documents.
+183. Search a zip bundle of sample documents.
+184. Sort a zip bundle of sample documents.
+185. Filter a zip bundle of sample documents.
+186. Rename a zip bundle of sample documents.
+187. Compare a zip bundle of sample documents.
+188. Archive a zip bundle of sample documents.
+189. Validate a zip bundle of sample documents.
+190. Summarize a zip bundle of sample documents.
+191. Create multiple archives with overlapping contents.
+192. Inspect multiple archives with overlapping contents.
+193. Search multiple archives with overlapping contents.
+194. Sort multiple archives with overlapping contents.
+195. Filter multiple archives with overlapping contents.
+196. Rename multiple archives with overlapping contents.
+197. Compare multiple archives with overlapping contents.
+198. Archive multiple archives with overlapping contents.
+199. Validate multiple archives with overlapping contents.
+200. Summarize multiple archives with overlapping contents.
+
+## Shell scripting
+
+201. Create a script that reports file counts.
+202. Inspect a script that reports file counts.
+203. Search a script that reports file counts.
+204. Sort a script that reports file counts.
+205. Filter a script that reports file counts.
+206. Rename a script that reports file counts.
+207. Compare a script that reports file counts.
+208. Archive a script that reports file counts.
+209. Validate a script that reports file counts.
+210. Summarize a script that reports file counts.
+211. Create a script that checks required commands.
+212. Inspect a script that checks required commands.
+213. Search a script that checks required commands.
+214. Sort a script that checks required commands.
+215. Filter a script that checks required commands.
+216. Rename a script that checks required commands.
+217. Compare a script that checks required commands.
+218. Archive a script that checks required commands.
+219. Validate a script that checks required commands.
+220. Summarize a script that checks required commands.
+221. Create a script that rotates old logs.
+222. Inspect a script that rotates old logs.
+223. Search a script that rotates old logs.
+224. Sort a script that rotates old logs.
+225. Filter a script that rotates old logs.
+226. Rename a script that rotates old logs.
+227. Compare a script that rotates old logs.
+228. Archive a script that rotates old logs.
+229. Validate a script that rotates old logs.
+230. Summarize a script that rotates old logs.
+231. Create a script that organizes downloads by extension.
+232. Inspect a script that organizes downloads by extension.
+233. Search a script that organizes downloads by extension.
+234. Sort a script that organizes downloads by extension.
+235. Filter a script that organizes downloads by extension.
+236. Rename a script that organizes downloads by extension.
+237. Compare a script that organizes downloads by extension.
+238. Archive a script that organizes downloads by extension.
+239. Validate a script that organizes downloads by extension.
+240. Summarize a script that organizes downloads by extension.
+
+## Data and formats
+
+241. Create JSON records with nested fields.
+242. Inspect JSON records with nested fields.
+243. Search JSON records with nested fields.
+244. Sort JSON records with nested fields.
+245. Filter JSON records with nested fields.
+246. Rename JSON records with nested fields.
+247. Compare JSON records with nested fields.
+248. Archive JSON records with nested fields.
+249. Validate JSON records with nested fields.
+250. Summarize JSON records with nested fields.
+251. Create YAML configuration with several environments.
+252. Inspect YAML configuration with several environments.
+253. Search YAML configuration with several environments.
+254. Sort YAML configuration with several environments.
+255. Filter YAML configuration with several environments.
+256. Rename YAML configuration with several environments.
+257. Compare YAML configuration with several environments.
+258. Archive YAML configuration with several environments.
+259. Validate YAML configuration with several environments.
+260. Summarize YAML configuration with several environments.
+261. Create XML entries with attributes and text.
+262. Inspect XML entries with attributes and text.
+263. Search XML entries with attributes and text.
+264. Sort XML entries with attributes and text.
+265. Filter XML entries with attributes and text.
+266. Rename XML entries with attributes and text.
+267. Compare XML entries with attributes and text.
+268. Archive XML entries with attributes and text.
+269. Validate XML entries with attributes and text.
+270. Summarize XML entries with attributes and text.
+271. Create Markdown notes with headings and checklists.
+272. Inspect Markdown notes with headings and checklists.
+273. Search Markdown notes with headings and checklists.
+274. Sort Markdown notes with headings and checklists.
+275. Filter Markdown notes with headings and checklists.
+276. Rename Markdown notes with headings and checklists.
+277. Compare Markdown notes with headings and checklists.
+278. Archive Markdown notes with headings and checklists.
+279. Validate Markdown notes with headings and checklists.
+280. Summarize Markdown notes with headings and checklists.
+
+## System investigation
+
+281. Create a process list captured for later review.
+282. Inspect a process list captured for later review.
+283. Search a process list captured for later review.
+284. Sort a process list captured for later review.
+285. Filter a process list captured for later review.
+286. Rename a process list captured for later review.
+287. Compare a process list captured for later review.
+288. Archive a process list captured for later review.
+289. Validate a process list captured for later review.
+290. Summarize a process list captured for later review.
+291. Create disk usage results from several directories.
+292. Inspect disk usage results from several directories.
+293. Search disk usage results from several directories.
+294. Sort disk usage results from several directories.
+295. Filter disk usage results from several directories.
+296. Rename disk usage results from several directories.
+297. Compare disk usage results from several directories.
+298. Archive disk usage results from several directories.
+299. Validate disk usage results from several directories.
+300. Summarize disk usage results from several directories.
+301. Create environment variables safe for practice.
+302. Inspect environment variables safe for practice.
+303. Search environment variables safe for practice.
+304. Sort environment variables safe for practice.
+305. Filter environment variables safe for practice.
+306. Rename environment variables safe for practice.
+307. Compare environment variables safe for practice.
+308. Archive environment variables safe for practice.
+309. Validate environment variables safe for practice.
+310. Summarize environment variables safe for practice.
+311. Create command history examples with common mistakes.
+312. Inspect command history examples with common mistakes.
+313. Search command history examples with common mistakes.
+314. Sort command history examples with common mistakes.
+315. Filter command history examples with common mistakes.
+316. Rename command history examples with common mistakes.
+317. Compare command history examples with common mistakes.
+318. Archive command history examples with common mistakes.
+319. Validate command history examples with common mistakes.
+320. Summarize command history examples with common mistakes.

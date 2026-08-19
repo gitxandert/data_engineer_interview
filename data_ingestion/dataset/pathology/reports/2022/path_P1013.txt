@@ -1,0 +1,7 @@
+SURGICAL PATHOLOGY
+MRN: P1013
+Accession: SP-1013-1
+Collected: 2023-01-11
+FINAL DIAGNOSIS:
+Colorectal adenocarcinoma.
+Stage: III

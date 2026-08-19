@@ -1,0 +1,51 @@
+patient_key	primary_diagnosis	dx_dt	tumor_stage	disease_status	reporting_center
+p1001	Lung adenocarcinoma	2018-01-02	I	active	North Valley Medical Center
+P1002	malignant melanoma	04/09/2019	II	remission	Easton Univ Hosp
+P1003	C50.919	16-Jul-2020	III	follow-up	CCI
+P1004	Prostate adenocarcinoma	2021-10-23	IV	active	ST MARY'S
+P1005	Colorectal adenocarcinoma	01/05/2022	Unknown	remission	North Valley Medical Center
+P1006	lung adeno	12-Apr-2023	I	follow-up	Easton Univ Hosp
+P1007	Melanoma	2024-07-19	II	active	CCI
+P1008	C18.9	10/26/2018	III	remission	ST MARY'S
+P1009	Lung adenocarcinoma	08-Jan-2019	IV	follow-up	North Valley Medical Center
+p1010	Melanoma	2020-04-15	Unknown	active	Easton Univ Hosp
+P1011	invasive breast ca	07/22/2021	I	remission	CCI
+P1012	C61	04-Oct-2022	II	follow-up	ST MARY'S
+P1013	Colorectal adenocarcinoma	2023-01-11	III	active	North Valley Medical Center
+P1014	lung adeno	04/18/2024	IV	remission	Easton Univ Hosp
+P1015	C61	25-Jul-2018	Unknown	follow-up	CCI
+P1016	C18.9	2019-10-07	I	active	ST MARY'S
+P1017	Lung adenocarcinoma	01/14/2020	II	remission	North Valley Medical Center
+P1018	C43.9	21-Apr-2021	III	follow-up	Easton Univ Hosp
+p1019	Breast carcinoma	2022-07-03	IV	active	CCI
+P1020	prostate ca	10/10/2023	Unknown	remission	ST MARY'S
+P1021	Colorectal adenocarcinoma	17-Jan-2024	I	follow-up	North Valley Medical Center
+P1022	Breast carcinoma	2018-04-24	II	active	Easton Univ Hosp
+P1023	prostate ca	07/06/2019	III	remission	CCI
+P1024	C18.9	13-Oct-2020	IV	follow-up	ST MARY'S
+P1025	Lung adenocarcinoma	2021-01-20	Unknown	active	North Valley Medical Center
+P1026	malignant melanoma	04/02/2022	I	remission	Easton Univ Hosp
+P1027	C50.919	09-Jul-2023	II	follow-up	CCI
+p1028	Prostate adenocarcinoma	2024-10-16	III	active	ST MARY'S
+P1029	malignant melanoma	01/23/2018	IV	remission	North Valley Medical Center
+P1030	C50.919	05-Apr-2019	Unknown	follow-up	Easton Univ Hosp
+P1031	Prostate adenocarcinoma	2020-07-12	I	active	CCI
+P1032	C18.9	10/19/2021	II	remission	ST MARY'S
+P1033	Lung adenocarcinoma	26-Jan-2022	III	follow-up	North Valley Medical Center
+P1034	Melanoma	2023-04-08	IV	active	Easton Univ Hosp
+P1035	invasive breast ca	07/15/2024	Unknown	remission	CCI
+P1036	C34.90	22-Oct-2018	I	follow-up	ST MARY'S
+p1037	Melanoma	2019-01-04	II	active	North Valley Medical Center
+P1038	invasive breast ca	04/11/2020	III	remission	Easton Univ Hosp
+P1039	C61	18-Jul-2021	IV	follow-up	CCI
+P1040	C18.9	2022-10-25	Unknown	active	ST MARY'S
+P1041	Lung adenocarcinoma	01/07/2023	I	remission	North Valley Medical Center
+P1042	C43.9	14-Apr-2024	II	follow-up	Easton Univ Hosp
+P1043	CRC	2018-07-21	III	active	CCI
+P1044	C34.90	10/03/2019	IV	remission	ST MARY'S
+P1045	C43.9	10-Jan-2020	Unknown	follow-up	North Valley Medical Center
+p1046	Breast carcinoma	2021-04-17	I	active	Easton Univ Hosp
+P1047	prostate ca	07/24/2022	II	remission	CCI
+P1048	C18.9	06-Oct-2023	III	follow-up	ST MARY'S
+P1012	C61	04-Oct-2022	II	follow-up	ST MARY'S
+P9999	unknown primary	not recorded		test	TRAINING HOSPITAL

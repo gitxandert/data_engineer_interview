@@ -1,0 +1,4 @@
+Patient=P1010 | specimen=SP-1010-1
+DIAGNOSIS -- MELANOMA
+Clinical site: Easton University Hospital
+Signed electronically.

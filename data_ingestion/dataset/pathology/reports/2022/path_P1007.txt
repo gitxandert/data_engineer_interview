@@ -1,0 +1,4 @@
+CASE SP-1007-1
+SUBJECT p1007
+Microscopic description: lesional tissue present.
+Conclusion: findings support Melanoma.

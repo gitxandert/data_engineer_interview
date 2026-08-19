@@ -1,0 +1,4 @@
+CASE SP-1023-1
+SUBJECT p1023
+Microscopic description: lesional tissue present.
+Conclusion: findings support Prostate adenocarcinoma.

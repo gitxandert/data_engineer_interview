@@ -1,0 +1,4 @@
+Patient=P1022 | specimen=SP-1022-1
+DIAGNOSIS -- BREAST CARCINOMA
+Clinical site: Easton University Hospital
+Signed electronically.

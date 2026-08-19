@@ -1,0 +1,7 @@
+SURGICAL PATHOLOGY
+MRN: P1021
+Accession: SP-1021-1
+Collected: 2024-01-17
+FINAL DIAGNOSIS:
+Colorectal adenocarcinoma.
+Stage: I

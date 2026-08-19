@@ -1,0 +1,17 @@
+pat_id,birth_date,gender,facility,postal_code
+P1001,1938-01-01,F,North Valley Medical Center,10010
+P1002,1945-06-12,M,Easton University Hospital,10047
+P1003,1952-11-23,X,Coastal Cancer Institute,10084
+P1004,1959-04-07,F,St. Mary's Regional,10121
+P1005,1966-09-18,F,North Valley Medical Center,10158
+P1006,1973-02-02,M,Easton University Hospital,10195
+P1007,1980-07-13,X,Coastal Cancer Institute,10232
+P1008,1987-12-24,F,St. Mary's Regional,10269
+P1009,1939-05-08,F,North Valley Medical Center,10306
+P1010,1946-10-19,M,Easton University Hospital,10343
+P1011,1953-03-03,X,Coastal Cancer Institute,10380
+P1012,1960-08-14,F,St. Mary's Regional,10417
+P1013,1967-01-25,F,North Valley Medical Center,10454
+P1014,1974-06-09,M,Easton University Hospital,10491
+P1015,1981-11-20,X,Coastal Cancer Institute,10528
+P1016,1988-04-04,F,St. Mary's Regional,10565

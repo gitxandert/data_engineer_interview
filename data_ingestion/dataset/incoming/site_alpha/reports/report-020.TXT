@@ -1,0 +1,5 @@
+Path report
+ID P1020
+Prostate adenocarcinoma
+collection date 10/10/2023
+Comment: correlate clinically.
