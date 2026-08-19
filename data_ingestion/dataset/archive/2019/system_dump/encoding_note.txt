@@ -1,1 +1,0 @@
-Legacy system reportedly used Windows-1252; verify bytes before assuming.

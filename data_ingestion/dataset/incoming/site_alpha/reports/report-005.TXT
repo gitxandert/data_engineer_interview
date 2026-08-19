@@ -1,7 +1,0 @@
-SURGICAL PATHOLOGY
-MRN: P1005
-Accession: SP-1005-1
-Collected: 2022-01-05
-FINAL DIAGNOSIS:
-Colorectal adenocarcinoma.
-Stage: Unknown

@@ -1,4 +1,0 @@
-CASE SP-1003-1
-SUBJECT p1003
-Microscopic description: lesional tissue present.
-Conclusion: findings support Breast carcinoma.

@@ -1,7 +1,0 @@
-SURGICAL PATHOLOGY
-MRN: P1009
-Accession: SP-1009-1
-Collected: 2019-01-08
-FINAL DIAGNOSIS:
-Lung adenocarcinoma.
-Stage: IV

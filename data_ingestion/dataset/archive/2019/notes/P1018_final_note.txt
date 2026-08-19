@@ -1,4 +1,0 @@
-Patient=P1018 | specimen=SP-1018-1
-DIAGNOSIS -- MELANOMA
-Clinical site: Easton University Hospital
-Signed electronically.

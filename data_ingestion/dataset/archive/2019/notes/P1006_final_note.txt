@@ -1,4 +1,0 @@
-Patient=P1006 | specimen=SP-1006-1
-DIAGNOSIS -- LUNG ADENOCARCINOMA
-Clinical site: Easton University Hospital
-Signed electronically.
