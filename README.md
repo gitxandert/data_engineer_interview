@@ -4,8 +4,7 @@
 2. List the directory's contents.
 3. List all files in archive/.
 4. Go to the "user" home directory.
-5. Create an environment variable called ROOT and set it to
-$HOME/terminal_familiarity/archive.
+5. Create an environment variable called ROOT and set it to $HOME/data_engineer_interview/archive.
 6. Print the ROOT variable to the terminal.
 7. Go back to the archive/ directory using the environment variable.
 8. Return to the last directory you were in.
