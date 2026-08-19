@@ -1,2 +1,0 @@
-* TODO Review archive
-* DONE Create examples

@@ -1,4 +1,0 @@
-- Organize project files
-- Review application logs
-- Archive old notes
-

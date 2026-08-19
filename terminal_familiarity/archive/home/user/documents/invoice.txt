@@ -1,4 +1,0 @@
-INVOICE 1042
-Notebook x4    $20.00
-Pens x12       $9.00
-Total         $29.00

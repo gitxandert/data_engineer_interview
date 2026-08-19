@@ -1,4 +1,0 @@
-= Frequently Asked Questions =
-
-== Where are files? ==
-In the documents archive.
